@@ -69,7 +69,7 @@ export default function SettingsPage() {
                 }`}
                 style={
                   theme === t.id
-                    ? { ringColor: t.color, background: `${t.color}14`, boxShadow: `0 0 16px ${t.color}30` }
+                    ? ({ "--tw-ring-color": t.color, background: `${t.color}14`, "--tw-shadow": `0 0 16px ${t.color}30` } as React.CSSProperties)
                     : {}
                 }
               >
